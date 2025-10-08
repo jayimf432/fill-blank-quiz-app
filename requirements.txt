@@ -1,0 +1,26 @@
+# fastapi
+# uvicorn[standard]
+# transformers
+# torch
+# streamlit
+# requests
+
+
+# Core ML/NLP
+torch>=2.2.0
+transformers==4.44.2
+
+# Google Gemini
+google-generativeai==0.7.2
+
+# Web/UI
+streamlit==1.38.0
+fastapi==0.110.2
+uvicorn==0.29.0
+
+# Utils
+requests>=2.32.0
+numpy>=1.26.0
+
+# Optional (for dev)
+python-dotenv>=1.0.1
